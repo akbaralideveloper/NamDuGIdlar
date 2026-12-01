@@ -1,0 +1,6 @@
+{
+  "name": "NAMDU Gidlar Akademiyasi — Turizm va Mehmondo'stlik",
+  "description": "Namangan davlat universiteti Turizm va mehmondo'stlik yo'nalishi qoshidagi professional gidlar, tarjimon-gidlar va ekoturizm yo'riqchilarini tayyorlash akademiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
